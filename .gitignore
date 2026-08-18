@@ -32,3 +32,4 @@ tests/temp/
 *.csv
 *.json
 *.txt
+!requirements.txt
